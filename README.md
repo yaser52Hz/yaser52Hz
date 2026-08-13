@@ -1,22 +1,16 @@
+## This is Yasser Hossein-Zadeh
+
 > Just a curious mind.
 
 ### Interests
-
-**Astrophysics & Cosmology**
-- Compact objects · Pulsars · Degenerate matter
 - Magnetohydrodynamics
 - Stellar structure
-
-**Dynamical Systems**
-- Celestial mechanics
-- Hamiltonian & Lagrangian dynamics
-- Nonlinear dynamics & chaos
-
-**Statistical & Computational Physics**
 - Ising models
-- Stochastic processes · Random walks
-- Numerical methods
-
-**Biological & Complex Systems**
+- Random walks
 - Evolutionary game theory
-- Mathematical modeling of biological systems
+- Numerical and Computational Methods in Physics
+
+
+
+### Outside the lab!
+  [Castor & Pullox](https://t.me/gemini_twins)
