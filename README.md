@@ -1,16 +1,22 @@
-## Hi there 👋
+> Just a curious mind.
 
-<!--
-**yaser52Hz/yaser52Hz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Interests
 
-Here are some ideas to get you started:
+**Astrophysics & Cosmology**
+- Compact objects · Pulsars · Degenerate matter
+- Magnetohydrodynamics
+- Stellar structure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Dynamical Systems**
+- Celestial mechanics
+- Hamiltonian & Lagrangian dynamics
+- Nonlinear dynamics & chaos
+
+**Statistical & Computational Physics**
+- Ising models
+- Stochastic processes · Random walks
+- Numerical methods
+
+**Biological & Complex Systems**
+- Evolutionary game theory
+- Mathematical modeling of biological systems
