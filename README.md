@@ -2,7 +2,7 @@
 
 > Just a curious mind.
 
-### Interests
+I'm a curious high school student Interested in:
 - Magnetohydrodynamics
 - Stellar structure
 - Ising models
